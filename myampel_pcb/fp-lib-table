@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "xiao-esp32-c5") (type "KiCad") (uri "/Users/jinwoowang/project/gogo-boot/myampel-pcb/New_XIAO_Series_Footprints") (options "") (descr ""))
+)

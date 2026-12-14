@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "xiao-esp32-c5") (type "KiCad") (uri "/Users/jinwoowang/project/gogo-boot/myampel-pcb/XIAO_Series_SCH_Symbols") (options "") (descr ""))
+)
